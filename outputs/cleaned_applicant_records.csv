@@ -1,0 +1,8 @@
+applicant_id,email,city,cgpa,stipend_inr,applied_date,is_stipend_outlier
+101,asha@x.in,Bengaluru,8.9,25000.0,2026-01-05,False
+102,ravi@x.in,Pune,7.4,18000.0,2026-01-07,False
+103,neha@x.in,Pune,8.5,22000.0,2026-01-09,False
+104,arjun@x.in,Jaipur,8.5,20000.0,2026-02-11,False
+105,sara@x.in,Mumbai,9.1,23000.0,,False
+106,kiran@x.in,Delhi,8.2,24000.0,2026-02-15,False
+107,dev@x.in,Hyderabad,8.5,250000.0,2026-02-18,True

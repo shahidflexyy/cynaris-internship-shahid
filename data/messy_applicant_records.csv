@@ -1,0 +1,9 @@
+applicant_id,email,city,cgpa,stipend_inr,applied_date
+101, ASHA@X.IN , Bengaluru ,8.9,25000,2026-01-05
+102,ravi@x.in,pune,7.4,18000,2026-01-07
+101,asha@x.in,BENGALURU,8.9,25000,2026-01-05
+103,neha@x.in,Pune,,22000,2026-01-09
+104,arjun@x.in,JAIPUR,invalid,20000,2026-02-11
+105,sara@x.in,Mumbai,9.1,,not_a_date
+106,kiran@x.in,Delhi,8.2,24000,2026-02-15
+107,dev@x.in,Hyderabad,8.5,250000,2026-02-18
