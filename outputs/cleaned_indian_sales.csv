@@ -1,0 +1,13 @@
+order_id,city,category,units,revenue_inr,zone,tier
+1001,Bengaluru,Electronics,3,45000,South,Tier-1
+1002,Mumbai,Apparel,5,12500,West,Tier-1
+1003,Delhi,Electronics,2,32000,North,Tier-1
+1004,Chennai,Groceries,10,6500,South,Tier-1
+1005,Hyderabad,Electronics,4,58000,South,Tier-1
+1006,Pune,Apparel,6,15000,West,Tier-2
+1007,Bengaluru,Groceries,8,5200,South,Tier-1
+1008,Mumbai,Electronics,1,18000,West,Tier-1
+1009,Delhi,Apparel,7,17500,North,Tier-1
+1010,Chennai,Electronics,3,41000,South,Tier-1
+1011,Hyderabad,Groceries,12,7800,South,Tier-1
+1012,Pune,Electronics,2,29000,West,Tier-2
