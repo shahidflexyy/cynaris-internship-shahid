@@ -1,0 +1,31 @@
+feature,selected,rfe_rank,f_score,chi2_score
+radius error,True,1,268.84,17.32
+worst texture,True,1,149.6,8.74
+worst area,True,1,661.6,35.04
+worst concave points,True,1,964.39,46.34
+worst radius,True,1,860.78,34.12
+worst perimeter,False,2,897.94,34.44
+mean concave points,False,3,861.68,52.41
+area error,False,4,243.65,19.68
+worst concavity,False,5,436.69,31.56
+compactness error,False,6,53.25,5.06
+worst smoothness,False,7,122.47,5.68
+mean area,False,8,573.06,29.33
+perimeter error,False,9,253.9,16.04
+mean compactness,False,10,313.23,20.35
+worst symmetry,False,11,118.86,5.56
+mean radius,False,12,646.98,24.9
+mean concavity,False,13,533.79,46.19
+mean texture,False,14,118.1,6.39
+mean perimeter,False,15,697.24,26.53
+fractal dimension error,False,16,3.47,0.29
+symmetry error,False,17,0.02,0.0
+smoothness error,False,18,2.56,0.15
+worst fractal dimension,False,19,66.44,4.41
+mean fractal dimension,False,20,0.09,0.01
+concave points error,False,21,113.26,5.78
+texture error,False,22,0.04,0.0
+mean smoothness,False,23,83.65,2.98
+concavity error,False,24,39.01,2.64
+mean symmetry,False,25,69.53,3.13
+worst compactness,False,26,304.34,20.99
