@@ -1,0 +1,17 @@
+=== Baseline LogisticRegression ===
+Accuracy         : 0.8233
+Pos Rate (Priv=1): 0.5882 | (Unpriv=0): 0.2604
+Disparate Impact : 0.4427 (80% rule flag: BIAS_RISK)
+DP Difference    : 0.3278
+TPR Gap          : 0.2192 | FPR Gap: 0.1243
+
+=== Reweighed LogisticRegression ===
+Accuracy         : 0.8367
+Pos Rate (Priv=1): 0.5931 | (Unpriv=0): 0.2708
+Disparate Impact : 0.4566 (80% rule flag: BIAS_RISK)
+DP Difference    : 0.3223
+TPR Gap          : 0.2451 | FPR Gap: 0.0869
+
+Feature Contributions (std-space weights): {'feature_a': np.float64(2.3738), 'feature_b': np.float64(1.3835)}
+SHAP fallback note: ModuleNotFoundError
+Reference W4D1 Dataset Check: 569 rows, 30 features
