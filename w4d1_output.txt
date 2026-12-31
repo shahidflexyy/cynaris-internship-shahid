@@ -1,0 +1,33 @@
+Dataset: 569 samples, 30 features, 2 classes
+
+--- Hold-Out Test Metrics ---
+
+Logistic Regression:
+  Precision : 0.9861
+  Recall    : 0.9861
+  F1-Score  : 0.9861
+  ROC-AUC   : 0.9954
+
+Decision Tree:
+  Precision : 0.9559
+  Recall    : 0.9028
+  F1-Score  : 0.9286
+  ROC-AUC   : 0.9157
+
+Random Forest:
+  Precision : 0.9589
+  Recall    : 0.9722
+  F1-Score  : 0.9655
+  ROC-AUC   : 0.9937
+
+--- 5-Fold Stratified CV Results ---
+Logistic Regression  | ROC-AUC: 0.9953 ± 0.0053 | F1: 0.9794 ± 0.0127
+Decision Tree        | ROC-AUC: 0.9000 ± 0.0368 | F1: 0.9299 ± 0.0204
+Random Forest        | ROC-AUC: 0.9885 ± 0.0083 | F1: 0.9651 ± 0.0097
+
+--- Decision Tree Learning Curve (Mean ROC-AUC) ---
+Train size  91 | Train AUC: 1.0000 | Val AUC: 0.8657 | Gap: 0.1343
+Train size 182 | Train AUC: 1.0000 | Val AUC: 0.8806 | Gap: 0.1194
+Train size 273 | Train AUC: 1.0000 | Val AUC: 0.9024 | Gap: 0.0976
+Train size 364 | Train AUC: 1.0000 | Val AUC: 0.9086 | Gap: 0.0914
+Train size 455 | Train AUC: 1.0000 | Val AUC: 0.9000 | Gap: 0.1000
