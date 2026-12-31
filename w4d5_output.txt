@@ -1,0 +1,34 @@
+=== LogisticRegression ===
+              precision    recall  f1-score   support
+
+           0     1.0000    1.0000    1.0000        20
+           1     1.0000    1.0000    1.0000        20
+
+    accuracy                         1.0000        40
+   macro avg     1.0000    1.0000    1.0000        40
+weighted avg     1.0000    1.0000    1.0000        40
+
+Confusion Matrix:
+ [[20  0]
+ [ 0 20]]
+ROC-AUC: 1.0000
+Summary -> Acc: 1.0000 | Prec: 1.0000 | Rec: 1.0000
+
+=== RandomForestClassifier ===
+              precision    recall  f1-score   support
+
+           0     1.0000    1.0000    1.0000        20
+           1     1.0000    1.0000    1.0000        20
+
+    accuracy                         1.0000        40
+   macro avg     1.0000    1.0000    1.0000        40
+weighted avg     1.0000    1.0000    1.0000        40
+
+Confusion Matrix:
+ [[20  0]
+ [ 0 20]]
+ROC-AUC: 1.0000
+Summary -> Acc: 1.0000 | Prec: 1.0000 | Rec: 1.0000
+
+Sample predictions: [('Clean API and fast response times', 1), ('Constant timeouts and broken deployment', 0)]
+Tabular Sanity Check (Breast Cancer) -> LR Acc: 0.9825 | RF Acc: 0.9561
