@@ -1,0 +1,23 @@
+Wine Dataset: 178 samples, 13 features, 3 classes
+
+--- GridSearchCV (Random Forest) ---
+Best Params : {'max_depth': None, 'min_samples_split': 2, 'n_estimators': 50}
+Best CV Acc : 0.9862
+Test Acc    : 1.0000
+Time Taken  : 4.85s
+
+--- RandomizedSearchCV (Random Forest) ---
+Best Params : {'n_estimators': 150, 'min_samples_split': 2, 'max_depth': 3}
+Best CV Acc : 0.9862
+Test Acc    : 1.0000
+Time Taken  : 0.72s
+
+--- Bias-Variance / Regularisation Check (Logistic Regression C) ---
+L1 | C=0.01 | Train: 0.3310 | CV: 0.4012 ± 0.0103 | Test: 0.3333
+L1 | C=0.10 | Train: 0.9718 | CV: 0.9579 ± 0.0405 | Test: 1.0000
+L1 | C=1.00 | Train: 1.0000 | CV: 0.9931 ± 0.0138 | Test: 0.9722
+L1 | C=10.00 | Train: 1.0000 | CV: 0.9860 ± 0.0172 | Test: 0.9722
+L2 | C=0.01 | Train: 0.9859 | CV: 0.9791 ± 0.0277 | Test: 1.0000
+L2 | C=0.10 | Train: 0.9930 | CV: 0.9931 ± 0.0138 | Test: 1.0000
+L2 | C=1.00 | Train: 1.0000 | CV: 0.9931 ± 0.0138 | Test: 0.9722
+L2 | C=10.00 | Train: 1.0000 | CV: 0.9860 ± 0.0172 | Test: 0.9722
